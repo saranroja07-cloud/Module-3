@@ -15,7 +15,8 @@ items=[100,200,300,400,500]
 print(sum(items))
 
 ## Output
-![Uploading image.png…]()
+<img width="262" height="67" alt="Screenshot 2026-12-16 104304" src="https://github.com/user-attachments/assets/71b70524-4841-4682-a9af-39bf99562dab" />
+
 
 
 ## Result

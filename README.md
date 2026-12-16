@@ -91,7 +91,7 @@ def remove(a):
 remove("Dragonsball")
 
 ## Output
-![Uploading Screenshot 2026-12-16 104837.png…]()
+<img width="377" height="130" alt="Screenshot 2026-12-16 104837" src="https://github.com/user-attachments/assets/ee9473ea-97a2-40ec-9161-ec8d2bb9fdd4" />
 
 
 ## Result

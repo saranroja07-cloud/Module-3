@@ -10,8 +10,13 @@ To write a Python program that calculates the **sum of all elements** in a list.
 
 ## 🧾 Program
 
-Add code here
+items=[100,200,300,400,500]
+
+print(sum(items))
 
 ## Output
+![Uploading image.png…]()
+
 
 ## Result
+Thus, the Python program that calculates the **sum of all elements** in a list is executed successfully and the output is verified.

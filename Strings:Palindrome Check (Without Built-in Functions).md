@@ -26,7 +26,7 @@ else:
     print("The entered string is not palindrome")
 
 ## Output
-![Uploading Screenshot 2026-12-16 105108.png…]()
+<img width="415" height="85" alt="Screenshot 2026-12-16 105108" src="https://github.com/user-attachments/assets/8497ea64-bed7-4fd3-8a3a-55377b212596" />
 
 
 ## Result

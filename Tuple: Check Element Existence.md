@@ -1,4 +1,4 @@
-<img width="270" height="106" alt="image" src="https://github.com/user-attachments/assets/b953d8b3-4a66-4dbc-8db9-f4f796f57d45" /># Tuple in Python: Check Element Existence
+
 
 ## 🎯 Aim
 To write a Python program that checks if the element `'n'` and the element `8` exist within a given tuple.
